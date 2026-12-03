@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparador Pokémon - Versus 1x1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Batalha de Status 1x1</h1>
+      <p>Digite o nome ou número de dois Pokémon para comparar</p>
+    </header>
+
+    <div class="arena">
+      <!-- Lado A -->
+      <section class="fighter-card" id="card-1">
+        <div class="search-box">
+          <input type="text" id="input-1" placeholder="Ex: charizard ou 6" value="charizard">
+        </div>
+        <div id="info-1" class="fighter-info">
+          <img id="img-1" src="" alt="Pokémon 1">
+          <h2 id="name-1">---</h2>
+          <span id="type-1" class="badge">---</span>
+          <ul class="stats-list" id="stats-1"></ul>
+        </div>
+        <p id="error-1" class="error hidden">Não encontrado!</p>
+      </section>
+
+      <!-- Centro VS -->
+      <div class="vs-divider">
+        <span class="vs-badge">VS</span>
+        <button id="compare-btn">Comparar!</button>
+      </div>
+
+      <!-- Lado B -->
+      <section class="fighter-card" id="card-2">
+        <div class="search-box">
+          <input type="text" id="input-2" placeholder="Ex: blastoise ou 9" value="blastoise">
+        </div>
+        <div id="info-2" class="fighter-info">
+          <img id="img-2" src="" alt="Pokémon 2">
+          <h2 id="name-2">---</h2>
+          <span id="type-2" class="badge">---</span>
+          <ul class="stats-list" id="stats-2"></ul>
+        </div>
+        <p id="error-2" class="error hidden">Não encontrado!</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

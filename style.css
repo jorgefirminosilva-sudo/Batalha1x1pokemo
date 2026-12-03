@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #1d2c5e 0%, #2a75bb 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .container {
+    background: #ffffff;
+    border: 5px solid #ffcb05;
+    border-radius: 20px;
+    padding: 2rem;
+    width: 100%;
+    max-width: 850px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  }
+  
+  header {
+    text-align: center;
+    margin-bottom: 1.8rem;
+  }
+  
+  header h1 {
+    color: #ee1515;
+    font-size: 1.8rem;
+    margin-bottom: 4px;
+  }
+  
+  header p {
+    color: #555;
+    font-size: 0.95rem;
+  }
+  
+  .arena {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  
+  .fighter-card {
+    flex: 1;
+    background: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 14px;
+    padding: 1.2rem;
+    text-align: center;
+  }
+  
+  .search-box input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #2a75bb;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    outline: none;
+  }
+  
+  .fighter-info img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+  }
+  
+  .fighter-info h2 {
+    text-transform: capitalize;
+    color: #222;
+    margin: 8px 0 4px;
+  }
+  
+  .badge {
+    display: inline-block;
+    background: #2a75bb;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  
+  .stats-list {
+    list-style: none;
+    text-align: left;
+  }
+  
+  .stats-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    background: #e9ecef;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  
+  /* Cores de comparação */
+  .stats-list li.win {
+    background-color: #d4edda;
+    color: #155724;
+    border-left: 4px solid #28a745;
+  }
+  
+  .stats-list li.lose {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+  }
+  
+  .vs-divider {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .vs-badge {
+    background: #ffcb05;
+    color: #1d2c5e;
+    font-weight: 900;
+    font-size: 1.4rem;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #1d2c5e;
+  }
+  
+  #compare-btn {
+    background: #ee1515;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  
+  #compare-btn:hover {
+    background: #c40f0f;
+  }
+  
+  .error {
+    color: #dc3545;
+    font-weight: bold;
+    margin-top: 1rem;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  /* Responsivo para telas menores */
+  @media (max-width: 700px) {
+    .arena {
+      flex-direction: column;
+    }
+    .fighter-card {
+      width: 100%;
+    }
+  }
